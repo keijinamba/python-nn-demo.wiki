@@ -6,5 +6,4 @@
 
 * [ニューラルネットワーク](https://github.com/keijinamba/python-nn-demo/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9%E3%83%AB%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF)
 
-* [勾配降下法
-](https://github.com/keijinamba/python-nn-demo/wiki/%E5%8B%BE%E9%85%8D%E9%99%8D%E4%B8%8B%E6%B3%95)
+* [勾配降下法](https://github.com/keijinamba/python-nn-demo/wiki/%E5%8B%BE%E9%85%8D%E9%99%8D%E4%B8%8B%E6%B3%95)
