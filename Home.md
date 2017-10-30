@@ -11,3 +11,5 @@
 * [勾配降下法](https://github.com/keijinamba/python-nn-demo/wiki/勾配降下法)
 
 * [誤差逆伝播法](https://github.com/keijinamba/python-nn-demo/wiki/誤差逆伝播法)
+
+* [動的モデル](https://github.com/keijinamba/python-nn-demo/wiki/動的モデル)
