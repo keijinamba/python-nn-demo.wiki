@@ -6,7 +6,7 @@
 
 * [パーセプトロン](https://github.com/keijinamba/python-nn-demo/wiki/パーセプトロン)
 
-* [確率論的曲線フィッティング](https://github.com/keijinamba/python-nn-demo/wiki/確率論的曲線フィッティング)
+* [確率論的曲線フィッティング](https://github.com/keijinamba/python-nn-demo/wiki/確率論的曲線フィッティング)
 
 * [ニューラルネットワーク](https://github.com/keijinamba/python-nn-demo/wiki/ニューラルネットワーク)
 
