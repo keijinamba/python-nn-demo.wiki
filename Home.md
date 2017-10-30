@@ -6,7 +6,7 @@
 
 * [パーセプトロン](https://github.com/keijinamba/python-nn-demo/wiki/パーセプトロン)
 
-* [ニューラルネットワーク](https://github.com/keijinamba/python-nn-demo/wiki/ニュラルネットワーク)
+* [ニューラルネットワーク](https://github.com/keijinamba/python-nn-demo/wiki/ニューラルネットワーク)
 
 * [勾配降下法](https://github.com/keijinamba/python-nn-demo/wiki/勾配降下法)
 
